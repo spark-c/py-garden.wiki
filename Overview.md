@@ -1,0 +1,39 @@
+Welcome! This page is barebones and is a work-in-progress.
+
+# Py-Garden Overview
+
+The project is organized into three main parts:
+1. The parent directory `py-garden/`, which contains the files required for basic config and starting the app;
+2. The [`data/`](#Data/) directory, which contains the bulk of the code for the project;
+3. The [`resources/`](#Resources/) directory, which contains the sprites, sounds, etc. for the project.
+
+## Py-Garden/
+### Config.py
+>>> *This module is likely to be replaced with a better solution*
+
+Defines a Config object with basic parameters such as screen resolution and FPS. The game is written with the expectation of a locked framerate, and altering this value will slightly alter its behavior.
+
+This object will be passed to a [Client](#Client.py) object, which will handle initializing pygame objects and resources.
+
+### Run.py
+This script imports [`main.py`](#Main.py), which creates our config and client objects, as well as defining the [`main() (TODO)`]() game loop. It then runs `main()`.
+
+### Misc
+Personally, I have created a couple of little batch files to help with the venv. Normally, to start the venv, you'd use `venv\Scripts\activate.bat` from the command line (and `...\deactivate.bat` to exit). For ease, you may like to create:
+
+act.bat
+```
+venv\Scripts\activate.bat
+```
+and deact.bat
+```
+venv\Scripts\deactivate.bat
+```
+so that you can manage the venv from the CLI with just a few keystrokes.
+
+## Data/
+### Client.py
+This is a way to abstract some of pygame's required setup out of `main.py`, and to help prevent confusing imports. All tidy in one object!
+
+For example, the main pygame display is accessed via `client.screen`, and the game clock handling fps is accessed via `client.clock`. Much of the data from config.py is passed into here.
+
