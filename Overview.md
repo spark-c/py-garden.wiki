@@ -2,11 +2,11 @@
 # Py-Garden Overview
 
 The project is organized into three main parts:
-1. The parent directory `py-garden/`, which contains the files required for basic config and starting the app;
-2. The [`data/`](#Data/) directory, which contains the bulk of the code for the project;
-3. The [`resources/`](#Resources/) directory, which contains the sprites, sounds, etc. for the project.
+1. The parent directory [`py-garden/`](#py-garden), which contains the files required for basic config and starting the app;
+2. The [`data/`](#data) directory, which contains the bulk of the code for the project;
+3. The [`resources/`](#resources) directory, which contains the sprites, sounds, etc. for the project.
 
-## py-garden/
+## <a name='py-garden'>py-garden/</a>
 ### config.py
 >>> *This module is likely to be replaced with a better solution*
 
@@ -30,7 +30,7 @@ venv\Scripts\deactivate.bat
 ```
 so that you can manage the venv from the CLI with just a few keystrokes.
 
-## data/
+## <a name='data'>data/</a>
 ### Client.py
 This is a way to abstract some of pygame's required setup out of `main.py`, and to help prevent confusing imports. All tidy in one object!
 
@@ -45,6 +45,6 @@ Here, upon being imported by [run.py TODO](), main.py retrieves our config objec
 >### objects
 Each subdir of objects/ contains code for the different types of Animals, Flora, Items, and Environment (e.g. Ground() for walking on). This usually consists of a Class file and perhaps a config file in JSON format.
 
-## resources/
+## <a name='resources'>resources/</a>
 As mentioned above, this directory tree contains sprites and sounds for the various game objects.
 
