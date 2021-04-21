@@ -43,7 +43,7 @@ The State Manager first initializes a handful of pygame.sprite.Group()s upon bei
 Here, upon being imported by [run.py TODO](), main.py retrieves our config object and instantiates the game Client object. Sprite objects (Animals, etc) are imported. And then the main() function is defined.
 
 >### objects
-Each subdir of objects/ contains code for the different types of Animals, Flora, Items, and Environment (e.g. Ground() for walking on). This usually consists of a Class file and perhaps a config file in JSON format.
+Each subdir of objects/ contains code for the different types of Animals, Flora, Items, UI, and Environment (e.g. Ground() for walking on). This usually consists of a Class file and perhaps a config file in JSON format.
 
 ## <a name='resources'>resources/</a>
 As mentioned above, this directory tree contains sprites and sounds for the various game objects.
