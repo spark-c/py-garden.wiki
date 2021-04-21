@@ -22,10 +22,12 @@ Personally, I have created a couple of little batch files to help with the venv.
 
 act.bat
 ```
+# Contents of act.bat
 venv\Scripts\activate.bat
 ```
 and deact.bat
 ```
+# Contents of deact.bat
 venv\Scripts\deactivate.bat
 ```
 so that you can manage the venv from the CLI with just a few keystrokes.
